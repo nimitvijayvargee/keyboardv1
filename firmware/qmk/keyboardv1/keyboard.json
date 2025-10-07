@@ -1,6 +1,6 @@
 {
     "manufacturer": "Nimit Vijayvargee",
-    "keyboard_name": "nimitboard76",
+    "keyboard_name": "keyboardv1",
     "maintainer": "NimitVijayvargee",
     "bootloader": "rp2040",
     "diode_direction": "COL2ROW",
