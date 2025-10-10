@@ -1,6 +1,5 @@
 # keybordv1
 
-# BOM:
 # BOM
 
 | Item                                           | Link                                                                                                                | Price       |
@@ -16,9 +15,10 @@
 | 1kg White PLA Filament (for case)              | [WOL3D White PLA](https://www.amazon.in/WOL-3D-Filaments-White/dp/B06Y35GHT8)                                       | ₹725        |
 | M3 Threaded Inserts                            | [M3 Threaded Inserts](https://www.amazon.in/M3X6-Brass-Threaded-Round-Insert/dp/B0BB86CQSJ)                         | ₹74         |
 | M3 Screws                                      | [M3 Screws](https://www.amazon.in/Rpi-shop-Phillip-Phillips-Quantity/dp/B08FG6GDDM)                                 | ₹250        |
-| **Total (excluding optional / missing)**       |                                                                                                                     | **₹12109**  |
+| Stabilizers - Screw in                         | [Stabilizers](https://stackskb.com/store/durock-smokey-screw-in-stabilizers-v2/)                                    | ₹1595       |
+| **Total (excluding optional / missing)**       |                                                                                                                     | **₹13704**  |
 
-**~US$137**
+**~US$154**
 
 # About
 A cool keyboard that follows the 75% ANSI layout, with a knob, an LCD and a rotary encoder. Built for design and vibes rather than functionality.
